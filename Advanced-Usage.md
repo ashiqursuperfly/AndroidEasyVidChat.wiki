@@ -6,6 +6,14 @@ gives you a pretty basic and functional video call application.
 
 But, there are some other interesting options that you can play around to tweak your video call.
 Here's a list of options:
+
+#### Live HUD and Stats
+```kotlin
+VidChatConfig.displayHUD = true
+VidChatConfig.rtcEventLogEnabled = true
+VidChatConfig.tracingEnabled = true
+VidChatConfig.isDebug = true // for console logging
+```
 #### Video Resolution
 ```kotlin
 // set any one of the following before calling video call intent
@@ -20,12 +28,15 @@ VidChatConfig.videoResolution = VideoResolution.VGA
 VidChatConfig.cameraFPS = FPSValues._15
 VidChatConfig.cameraFPS = FPSValues._30
 ```
-
-#### Live HUD and Stats
+#### Video Codec
 ```kotlin
-VidChatConfig.displayHUD = true
-VidChatConfig.rtcEventLogEnabled = true
-VidChatConfig.tracingEnabled = true
-VidChatConfig.isDebug = true // for console logging
+VidChatConfig.videoCodec = VideoCodec.VP8
+VidChatConfig.videoCodec = VideoCodec.VP9
+VidChatConfig.videoCodec = VideoCodec.H264_BASELINE
+VidChatConfig.videoCodec = VideoCodec.H264_HIGH
+``` 
+### Audio Codec
+```kotlin
+VidChatConfig.audioCodec = AudeoCodec.OPUS
+VidChatConfig.audioCodec = AudeoCodec.ISAC
 ```
-
