@@ -9,6 +9,13 @@ VidChatConfig.AlertDialogUI.textMsgColorHexSixDigitString = "#86b0a3"
 VidChatConfig.AlertDialogUI.titleTextColorHexSixDigitString = "#FFFFFF"
 VidChatConfig.AlertDialogUI.iconDrawableRes = R.drawable.ic_my_custom_drawable
 ```
+**Custom Error Message**
+```kotlin
+VidChatConfig.CustomErrorMsg.errorTitle = getString(R.string.error_bangla_title)
+VidChatConfig.CustomErrorMsg.errorMessage = getString(R.string.error_bangla_body)
+```
+
+
 **Video Chat Icons**
 ```kotlin
 VidChatConfig.VidChatIcons.micIcon = R.drawable.ic_my_custom_drawable
