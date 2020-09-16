@@ -5,6 +5,7 @@ VidChat.getCallingIntent(requireActivity(),roomID)
 gives you a pretty basic and functional video call application.
 
 But, there are some other interesting options that you can play around to tweak your video call.
+
 Here's a list of options:
 
 #### Live HUD and Stats
