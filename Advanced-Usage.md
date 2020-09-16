@@ -6,7 +6,7 @@ gives you a pretty basic and functional video call application.
 
 But, there are some other interesting options that you can play around to tweak your video call.
 
-Here's a list of options:
+Here's a list of options (in kotlin):
 
 #### Live HUD and Stats
 ```kotlin
@@ -41,3 +41,9 @@ VidChatConfig.videoCodec = VideoCodec.H264_HIGH
 VidChatConfig.audioCodec = AudeoCodec.OPUS
 VidChatConfig.audioCodec = AudeoCodec.ISAC
 ```
+
+**Note: All code demos are written in kotlin. But, if you are using java you just need set the parameters like so:**
+```java
+VidChatConfig.INSTANCE.setAudioCodec(AudeoCodec.OPUS);
+```
+
