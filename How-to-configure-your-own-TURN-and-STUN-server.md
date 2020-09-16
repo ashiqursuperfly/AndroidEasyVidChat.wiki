@@ -15,3 +15,5 @@ VidChatConfig.customTURNSTUNConfig = config
 CustomTURNSTUNConfig config = new CustomTURNSTUNConfig("your_turn_server_url", "your_turn_server_username", "your_turn_server_credential", "your_stun_server_url");
 VidChatConfig.INSTANCE.setCustomTURNSTUNConfig(config);
 ```
+
+**Note: If you feel like, you can improve how this feature works. Check the contributing guide and feel free to contribute. I really appreciate it :D !!**
