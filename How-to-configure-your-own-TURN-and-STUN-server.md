@@ -1,0 +1,17 @@
+In order to set your custom STUN TURN server config. You need to create a CustomTURNSTUNConfig Object and set its value before initiating your video call.
+**Kotlin**
+```kotlin
+val config = CustomTURNSTUNConfig(
+    turnServerUrl = "your_turn_server_url",
+    username = "your_turn_server_user_name",
+    credential = "your_stun_server_credential",
+    stunServerUrl = "your_stun_server_url"
+)
+
+VidChatConfig.customTURNSTUNConfig = config
+```
+**Java**
+```java
+CustomTURNSTUNConfig config = new CustomTURNSTUNConfig("your_turn_server_url", "your_turn_server_username", "your_turn_server_credential", "your_stun_server_url");
+VidChatConfig.INSTANCE.setCustomTURNSTUNConfig(config);
+```
