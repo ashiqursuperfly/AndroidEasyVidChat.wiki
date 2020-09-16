@@ -2,17 +2,23 @@ In order to set your custom STUN TURN server config. You need to create a Custom
 **Kotlin**
 ```kotlin
 val config = CustomTURNSTUNConfig(
-    turnServerUrl = "your_turn_server_url",
+    turnServerUrl = "turn:your_turn_server_url",
     username = "your_turn_server_user_name",
     credential = "your_stun_server_credential",
-    stunServerUrl = "your_stun_server_url"
+    stunServerUrl = "stun:your_stun_server_url"
 )
 
 VidChatConfig.customTURNSTUNConfig = config
 ```
 **Java**
 ```java
-CustomTURNSTUNConfig config = new CustomTURNSTUNConfig("your_turn_server_url", "your_turn_server_username", "your_turn_server_credential", "your_stun_server_url");
+CustomTURNSTUNConfig config = new CustomTURNSTUNConfig(
+    "turn:your_turn_server_url",
+    "your_turn_server_username",
+    "your_turn_server_credential",
+    "stun:your_stun_server_url"
+);
+
 VidChatConfig.INSTANCE.setCustomTURNSTUNConfig(config);
 ```
 
