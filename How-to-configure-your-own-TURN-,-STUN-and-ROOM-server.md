@@ -10,6 +10,8 @@ val config = CustomTURNSTUNConfig(
 )
 
 VidChatConfig.customTURNSTUNConfig = config
+// setting up custom room server url
+VidChatConfig.customRoomServerUrl = "room_server_url"
 ```
 **Java**
 ```java
@@ -21,6 +23,8 @@ CustomTURNSTUNConfig config = new CustomTURNSTUNConfig(
 );
 
 VidChatConfig.INSTANCE.setCustomTURNSTUNConfig(config);
+// setting up custom room server url
+VidChatConfig.INSTANCE.setCustomRoomServerUrl("room_server_url");
 ```
 
-**Note: If you feel like, you can improve how this feature works. Check the contributing guide and feel free to contribute. I really appreciate it :D !!**
+**Note: If you feel like, you can improve how this feature works. Check the contributing guide and feel free to contribute. Really appreciate it :D !!**
